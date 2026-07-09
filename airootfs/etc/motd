@@ -1,0 +1,18 @@
+To install [38;2;23;148;209mKaucjaOS[0m... Wait until first stable version
+
+For Wi-Fi, authenticate to the wireless network using the [36miwctl[0m utility.
+For mobile broadband (WWAN) modems, connect with the [36mmmcli[0m utility.
+Ethernet, WLAN and WWAN interfaces using DHCP should work automatically.
+
+After connecting to the internet, the installation guide can be accessed
+via the convenience script [38mKaucjaOS_ig[0m.
+
+[41m [41m [41m [40m [44m [40m [41m [46m [45m [41m [46m [43m [41m [43m [45m [40m [44m [40m [41m [44m [41m [41m [46m [42m [41m [44m [43m [41m [45m [40m [40m [44m [40m [41m [44m [42m [41m [46m [44m [41m [46m [47m [0m
+
+Aby zainstalowac [38;2;23;148;209mKaucjaOS[0m, poczekaj na pierwsza stabilna wersje.
+Dla Wi-Fi, zautentykuj bezprzewodową sieć internetową używając [36miwctl[0m.
+Dla modemów sieci mobilnej (WWAN), połącz się z [36mmcli[0m.
+Dla sieci kablowej, [31m nie rób nic[0m.
+
+Po połączeniu się z internetem, instalacyjny poradnik możesz
+znaleść w skrypcie [38mKaucjaOS_ig[0m.
